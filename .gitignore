@@ -1,0 +1,12 @@
+# Local planning / AI context — NEVER commit
+.claude/
+CLAUDE.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
